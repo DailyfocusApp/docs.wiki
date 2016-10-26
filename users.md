@@ -15,15 +15,15 @@ $ curl "http://api.dailyfocus.io/v1/users/michael?client_id=YOUR_CLIENT_ID"
 ```
 
 # Properties
-
-| Methods             | Path         | Description                    |
-|---------------------|--------------|--------------------------------|
-| id                  |              |                                |
-| permalink           |              |                                |
+| Name                   | Description                | Example value            |
+|:-----------------------|:----------------------------|--------------------------|
+| id `R`                 |   fdfdfd                         |                          |
+| permalink `R`          |                            |                          |
+| permalink `R|W|D`          |                            |                          |
 
 # Subresources
 
-| name | description | example value |
+| Methods             | Path         | Description                    |
 |------|-------------|---------------|
 |      |             |               |
 |      |             |               |
