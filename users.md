@@ -41,19 +41,9 @@ $ curl "http://api.dailyfocus.io/v1/users/michael?client_id=YOUR_CLIENT_ID"
 
 # Subresources
 
-| Methods | Path                | Description                       |
-|---------|---------------------|-----------------------------------|
-| POST    | /users              | Creates a new Dailyfocus User (authentication needed) |
-| GET     | /users/{UserID}     | Gets a Dailyfocus User (authentication needed)                                  |
-| PUT     | /users/{UserID}     | Updates information of a Dailyfocus User (authentication needed) |
-| DELETE  | /users/{UserID}     | Deletes a Dailyfocus user (authentication needed) |
-
-  Params:
-  * @Username
-  * @Email (optional)
-  * @GoogleID (optional)
-  
-  Result:
-  * error <boolean>
-  * message <String>
-  * user <UserObject>
+| Methods | Path                | Authentication | Description                       |
+|---------|---------------------|----------------|-------------------|
+| POST    | /users              | Yes | Creates a new Dailyfocus User (authentication needed) |
+| GET     | /users/{UserID}     | Yes | Gets a Dailyfocus User (authentication needed)                                  |
+| PUT     | /users/{UserID}     | Yes | Updates information of a Dailyfocus User (authentication needed) |
+| DELETE  | /users/{UserID}     | Yes | Deletes a Dailyfocus user (authentication needed) |
