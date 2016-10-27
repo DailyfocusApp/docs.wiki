@@ -10,15 +10,25 @@ $ curl "http://api.dailyfocus.io/v1/users/michael?client_id=YOUR_CLIENT_ID"
 ```JSON
 {
   "username": "michael",
-  "subscriptions": [] 
+  "email": "info@michael.com",
+  "activated": true,
+  "created_at": "2016-10-27T08:38:20.441Z",
+  "services": {
+    "google": {
+      "image": null,
+      "token": null,
+      "id": null
+    }
+  }
 }
 ```
 
 # Properties
-| Name                   | Description                | Example value            |
-|:-----------------------|:----------------------------|--------------------------|
-| id `R`                 |   fdfdfd                         |                          |
-| permalink `R`          |                            |                          |
+| Name                   | Description                   | Example value            |
+|:-----------------------|:------------------------------|--------------------------|
+| username `R`           | Unique value to identify user | michael                  |
+| email `R`              | Unique value to identify user | info@michael.com         |
+| activated `R|W`        | True when the user accept the 'confirmation email'. Some functions needs to have an activated account  |   True, False                       |
 | permalink `R|W|D`          |                            |                          |
 
 # Subresources
