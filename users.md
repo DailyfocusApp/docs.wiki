@@ -28,8 +28,9 @@ $ curl "http://api.dailyfocus.io/v1/users/michael?client_id=YOUR_CLIENT_ID"
 |:-----------------------|:------------------------------|--------------------------|
 | username `R`           | Unique value to identify user | michael                  |
 | email `R`              | Unique value to identify user | info@michael.com         |
-| activated `R|W`        | True when the user accept the 'confirmation email'. Some functions needs to have an activated account  |   True, False                       |
-| permalink `R|W|D`          |                            |                          |
+| activated `R|W`        | True when the user accept the 'confirmation email'. Some functions needs to have an activated account  |   true, false                       |
+| username `R`           | Unique value to identify user | michael                  |
+| created_at `R`          | Date when user created a Dailyfocus Account | 2016-10-27T08:38:20.441Z |
 
 # Subresources
 
