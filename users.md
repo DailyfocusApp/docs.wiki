@@ -1,4 +1,6 @@
-A Dailyfocus user
+# /users
+
+A dailyfocus User
 
 Base API endpoint: http://api.dailyfocus.io/v1/users
 
@@ -24,6 +26,7 @@ $ curl "http://api.dailyfocus.io/v1/users/michael?client_id=YOUR_CLIENT_ID"
 ```
 
 # Properties
+
 | Name                         | Description                   | Example value            |
 |:-----------------------------|:------------------------------|--------------------------|
 | username `R`                 | Unique value to identify user | michael                  |
@@ -34,19 +37,17 @@ $ curl "http://api.dailyfocus.io/v1/users/michael?client_id=YOUR_CLIENT_ID"
 | services                     | Dictionary containing tokens of the connected services by user |  |
 | services.google.id           | Google ID | 34342231312312 |
 | services.google.token        | Google User Session token  | 231jhfsdafSAkjhfds2387f9asdfsjkh-fadsf |
-| services.google.image        | Google User avatar image (50px) | https://lh3.googleusercontent.com/**/photo.jpg
+| services.google.image        | Google User avatar image (50px) | https://lh3.googleusercontent.com/.../photo.jpg
 
 # Subresources
 
-| Methods             | Path         | Description                    |
-|------|-------------|---------------|
-|      |             |               |
-|      |             |               |
-|      |             |               |
+| Methods | Path                | Description                       |
+|---------|---------------------|-----------------------------------|
+| POST    | /users              | Creates a new Dailyfocus User (authentication needed) |
+| GET     | /users/{UserID}     | Gets a Dailyfocus User (authentication needed)                                  |
+| PUT     | /users/{UserID}     | Updates information of a Dailyfocus User (authentication needed) |
+| DELETE  | /users/{UserID}     | Deletes a Dailyfocus user (authentication needed) |
 
-> /< username > (Required authentication)
-  On success, returns a user object. In other case an error message is returned.
-  
   Params:
   * @Username
   * @Email (optional)
